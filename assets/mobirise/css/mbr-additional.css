@@ -184,8 +184,8 @@ body {
 }
 .btn-secondary,
 .btn-secondary:active {
-  background-color: #393193 !important;
-  border-color: #393193 !important;
+  background-color: #d379fc !important;
+  border-color: #d379fc !important;
   color: #ffffff !important;
   box-shadow: none;
 }
@@ -194,8 +194,8 @@ body {
 .btn-secondary.focus,
 .btn-secondary.active {
   color: inherit;
-  background-color: #483eb9 !important;
-  border-color: #483eb9 !important;
+  background-color: #c54efc !important;
+  border-color: #c54efc !important;
   box-shadow: none;
 }
 .btn-secondary.disabled,
