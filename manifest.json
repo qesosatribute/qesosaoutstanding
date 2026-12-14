@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Outstanding Alumni - QESOSA",
+  "short_name": "QESOSA Alumni",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#723193",
+  "icons": [
+    {
+      "src": "assets/images/asset-14x2-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
